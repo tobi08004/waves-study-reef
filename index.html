@@ -1259,7 +1259,7 @@
       </button>
 
       <button type="button" class="countdown-btn" id="sidebarCountdownBtn" title="Edit countdown date">
-        <span id="sidebarCdLabel">BLEPP Countdown</span>
+        <span id="sidebarCdLabel">PMLE Countdown</span>
         <span class="countdown-days-gold" id="sidebarCdDays">--d</span>
       </button>
 
@@ -1289,7 +1289,7 @@
           <div class="countdown-row">
             <span>
               <span class="countdown-num" id="heroCdDays">--</span>
-              <span id="heroCdText">Days until BLEPP · Aug 26, 2027</span>
+              <span id="heroCdText">Days until PMLE · Aug 26, 2027</span>
             </span>
             <button type="button" class="icon-btn" id="heroEditCdBtn" aria-label="Edit countdown date" title="Edit countdown date">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -1834,7 +1834,7 @@
       </div>
       <div class="modal-field">
         <label for="cdLabelInput">Event Label</label>
-        <input type="text" id="cdLabelInput" class="wall-input" maxlength="40" value="BLEPP" />
+        <input type="text" id="cdLabelInput" class="wall-input" maxlength="40" value="PMLE" />
       </div>
       <div class="modal-actions">
         <button type="button" class="btn-ghost" id="cdResetBtn">Reset Default</button>
@@ -2084,7 +2084,7 @@
       /* 5. LIVE COUNTDOWN + CLAMP AT 0d / "Exam Day" (Task 4C) */
       function initCountdown() {
         var DEFAULT_DATE = '2027-08-26';
-        var DEFAULT_LABEL = 'BLEPP';
+        var DEFAULT_LABEL = 'PMLE';
         var data = getStore('reef_countdown', { date: DEFAULT_DATE, label: DEFAULT_LABEL });
 
         var heroDays = document.getElementById('heroCdDays');
